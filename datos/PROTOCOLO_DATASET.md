@@ -21,7 +21,7 @@ datos sirven de base, pero entonces hay que dibujar cajas.
 | `no_alga_fibra` | fibras, pelos, filamentos sin pigmento | algas filamentosas (→ `otra_alga`) |
 | `no_alga_burbuja` | burbujas | — |
 | `no_alga_detrito` | partículas, restos, polvo, cristales | — |
-| `borroso` | objetos que no se pueden identificar por desenfoque (la app los marca `descartado`) | — |
+| `borroso` | solo recortes **vacíos** (sin objeto visible) o casi negros. Criterio de Daniela (02/12/2026): una célula o filamento blando pero visible cuenta como su especie | células blandas pero visibles (→ especie) |
 | `duda` | quien etiqueta no está seguro | **no se usa para entrenar ni para evaluar** |
 
 Las algas se etiquetan a nivel de especie aunque formen colonias: la colonia es parte de la especie.

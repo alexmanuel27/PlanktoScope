@@ -1,0 +1,16 @@
+REVISIÓN A CIEGAS (para Daniela) — unos 15-20 minutos
+
+En "sin_clasificar" hay 180 recortes elegidos al azar de los 1800 que ya etiquetó Claude.
+Arrastra cada uno a la carpeta que corresponda, SIN mirar las etiquetas de Claude.
+Después Claude compara tus etiquetas con las suyas: si coincidimos en más del 90 %, se entrena con las suyas.
+
+Carpetas:
+  chlorella_vulgaris / acutodesmus_obliquus / spirulina  → la especie, bien visible (sola o en grupo/filamento)
+  otra_alga        → un alga que no es la del cultivo (contaminación)
+  no_alga_fibra    → fibras, pelos, filamentos sin color
+  no_alga_burbuja  → burbujas
+  no_alga_detrito  → partículas, restos, polvo, cristales
+  borroso          → no se puede saber qué es por desenfoque, recorte vacío o solo un trozo al borde
+  duda             → no estás segura
+
+No cambies los nombres de los archivos. Cuando "sin_clasificar" esté vacía, avisa a Alex.

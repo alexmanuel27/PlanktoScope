@@ -24,3 +24,6 @@ capturas/
 
 # Bloqueos de KiCad
 *.lck
+
+# Muestras descargadas del equipo y dataset propio (GB): viven fuera de git
+planktoscope_samples/

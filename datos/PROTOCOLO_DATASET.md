@@ -16,6 +16,7 @@ datos sirven de base, pero entonces hay que dibujar cajas.
 |---|---|---|
 | `chlorella_vulgaris` | células del cultivo de *C. vulgaris*, sueltas o en grupos pequeños | — |
 | `acutodesmus_obliquus` | células o colonias (cenobios) del cultivo de *A. obliquus* (= *Tetradesmus obliquus*) | — |
+| `spirulina` | filamentos (tricomas) del cultivo de *Arthrospira* (espirulina); es una cianobacteria | — |
 | `otra_alga` | cualquier otra alga: contaminación del cultivo, muestras de lago | — |
 | `no_alga_fibra` | fibras, pelos, filamentos sin pigmento | algas filamentosas (→ `otra_alga`) |
 | `no_alga_burbuja` | burbujas | — |

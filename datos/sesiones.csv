@@ -1,1 +1,10 @@
 sesion,fecha,origen,especie_cultivo,edad_cultivo_dias,dilucion,operador,fotos_desde,fotos_hasta,serie,um_por_px,particion,notas
+S007,2026-11-20,cultivo,chlorella_vulgaris,20,1:1,Daniela Martinez,69,178,serie_16..serie_26,1.3,train,Partición PROVISIONAL por series: solo hay una sesión de esta especie. BG-11; 108 mL en series de 40 mL
+S007,2026-11-20,cultivo,chlorella_vulgaris,20,1:1,Daniela Martinez,179,198,serie_27 serie_29,1.3,val,Partición PROVISIONAL por series
+S007,2026-11-20,cultivo,chlorella_vulgaris,20,1:1,Daniela Martinez,199,228,serie_30..serie_32,1.3,test,Partición PROVISIONAL por series
+S008,2026-11-21,cultivo,acutodesmus_obliquus,20,1:1,Daniela Martinez,229,270,serie_33..serie_37,1.3,train,"Partición PROVISIONAL por series. BG-11. Sin diluir: muy concentrada (~290 objetos/campo), diluir x10 la próxima"
+S008,2026-11-21,cultivo,acutodesmus_obliquus,20,1:1,Daniela Martinez,271,280,serie_38,1.3,val,Partición PROVISIONAL por series
+S008,2026-11-21,cultivo,acutodesmus_obliquus,20,1:1,Daniela Martinez,281,290,serie_39,1.3,test,Partición PROVISIONAL por series
+S009,2026-11-21,cultivo,spirulina,7,1:1,Daniela Martinez,291,315,serie_40..serie_42,1.3,train,Partición PROVISIONAL por series. Arthrospira platensis. Sin diluir. Medio GM_ZA_220
+S009,2026-11-21,cultivo,spirulina,7,1:1,Daniela Martinez,316,325,serie_43,1.3,val,Partición PROVISIONAL por series
+S009,2026-11-21,cultivo,spirulina,7,1:1,Daniela Martinez,326,340,serie_44 + fotos 336-340 (misma muestra),1.3,test,Partición PROVISIONAL por series
